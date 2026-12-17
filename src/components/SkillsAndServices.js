@@ -29,17 +29,19 @@ const SkillsAndServices = () => {
         </div>
 
         {/* Skills */}
-        <div className="flex flex-col justify-around w-[65%]">
-          {skillsData?.map((skill) => (
-            <div
-              key={skill.skillname}
-              className="w-full flex items-center gap-1"
-            >
-              <p className="w-[20%] font-semibold text-lg">{skill.skillname}</p>
-              <div className="w-full bg-white h-4 flex items-center px-1">
-                <div
-                  className={`bg-orange-200 w-[${skill.percentage}] h-2`}
-                ></div>
+        <div className="flex flex-col justify-around gap-6 w-[65%]">
+          {skillsData?.map((group) => (
+            <div key={group.category} className="w-full flex flex-col gap-2">
+              <p className="font-semibold text-lg">{group.category}</p>
+              <div className="flex flex-wrap gap-2">
+                {group.skills.map((skill) => (
+                  <span
+                    key={skill}
+                    className="bg-orange-200 text-black text-sm font-semibold rounded-full px-4 py-1"
+                  >
+                    {skill}
+                  </span>
+                ))}
               </div>
             </div>
           ))}

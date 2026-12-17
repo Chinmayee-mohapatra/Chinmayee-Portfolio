@@ -1,22 +1,33 @@
 [
   {
-    "skillname": "HTML",
-    "percentage": "90%"
+    "category": "Languages",
+    "skills": ["JavaScript", "Node.js", "SQL", "Data Structures", "Algorithms"]
   },
   {
-    "skillname": "CSS",
-    "percentage": "80%"
+    "category": "Backend & Integrations",
+    "skills": [
+      "REST APIs",
+      "Kafka",
+      "System Design",
+      "ServiceNow Platform",
+      "UI Builder",
+      "Flow Designer"
+    ]
   },
   {
-    "skillname": "Tailwind CSS",
-    "percentage": "90%"
+    "category": "GenAI & Testing",
+    "skills": [
+      "Claude Skills",
+      "MCP",
+      "Now Assist",
+      "Figma MCP",
+      "Devin",
+      "Selenium",
+      "Playwright"
+    ]
   },
   {
-    "skillname": "JavaScript",
-    "percentage": "80%"
-  },
-  {
-    "skillname": "React JS",
-    "percentage": "90%"
+    "category": "Frontend",
+    "skills": ["React JS", "Redux Toolkit", "HTML", "CSS", "Tailwind CSS"]
   }
 ]
