@@ -1,33 +1,37 @@
 import React from "react";
 import AboutMe from "./AboutMe";
+import Experience from "./Experience";
 import SkillsAndServices from "./SkillsAndServices";
 import Portfolio from "./Portfolio";
 import Contact from "./Contact";
-import Experience from "./Experience";
 
 const AboutSection = () => {
   return (
-    <div>
-      <section id="about">
+    <>
+      <section id="about" className="section" aria-labelledby="about-title">
         <AboutMe />
       </section>
-      {/* Experience */}
-      <section id="experience">
+      <section
+        id="experience"
+        className="section"
+        aria-labelledby="experience-title"
+      >
         <Experience />
       </section>
-      {/* Services and skills */}
-      <section id="services-skills">
+      <section id="skills" className="section" aria-labelledby="skills-title">
         <SkillsAndServices />
       </section>
-      {/* Portfolio */}
-      <section id="projects">
+      <section
+        id="projects"
+        className="section"
+        aria-labelledby="projects-title"
+      >
         <Portfolio />
       </section>
-      {/* Contact */}
-      <section id="contact">
+      <section id="contact" className="section" aria-labelledby="contact-title">
         <Contact />
       </section>
-    </div>
+    </>
   );
 };
 

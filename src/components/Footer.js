@@ -2,11 +2,12 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div className=" bg-deep-blue text-white p-4">
-      <p className="flex justify-center gap-1">
-        By Chinmayee <span className="text-orange-200"> Mohapatra</span>, 2026
-      </p>
-    </div>
+    <footer className="border-t border-line">
+      <div className="mx-auto flex max-w-page flex-col justify-between gap-2 px-6 py-8 text-sm text-slate sm:flex-row md:px-10">
+        <p>Chinmayee Mohapatra, 2026</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
   );
 };
 

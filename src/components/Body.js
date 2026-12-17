@@ -4,10 +4,10 @@ import AboutSection from "./AboutSection";
 
 const Body = () => {
   return (
-    <div className="w-screen">
+    <>
       <IntroSection />
       <AboutSection />
-    </div>
+    </>
   );
 };
 

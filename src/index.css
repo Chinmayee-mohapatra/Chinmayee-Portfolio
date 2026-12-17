@@ -2,4 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url("https://fonts.googleapis.com/css2?family=Exo:wght@400;600;700&display=swap");
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  a {
+    @apply text-cobalt underline-offset-4;
+  }
+  a:hover {
+    @apply underline;
+  }
+  :focus-visible {
+    outline: 2px solid #2c4bc0;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto max-w-page px-6 md:px-10 py-16 md:py-24 border-t border-line grid gap-8 md:grid-cols-[13rem_1fr];
+  }
+  .section-title {
+    @apply font-display text-2xl font-semibold tracking-tight text-ink md:sticky md:top-24 self-start;
+  }
+  .field {
+    @apply w-full rounded-md border border-line bg-paper px-4 py-3 text-ink placeholder:text-slate focus:border-cobalt focus:outline-none;
+  }
+}
+
+@keyframes name-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.4em);
+    letter-spacing: 0.02em;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    letter-spacing: -0.035em;
+  }
+}
+
+.name-reveal {
+  animation: name-in 900ms cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .name-reveal {
+    animation: none;
+  }
+}
