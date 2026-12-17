@@ -15,6 +15,9 @@ const Header = () => {
               <a href="#about">About</a>
             </li>
             <li>
+              <a href="#experience">Experience</a>
+            </li>
+            <li>
               <a href="#services-skills">Services</a>
             </li>
             <li>

@@ -1,0 +1,45 @@
+{
+  "role": "Software Engineer",
+  "company": "ServiceNow",
+  "period": "July 2024 - Present",
+  "location": "Hyderabad, India",
+  "highlights": [
+    {
+      "title": "Kafka Integrations",
+      "detail": "Led them from requirements through deployment and post-release support, handling 8.5M messages a month."
+    },
+    {
+      "title": "Consumption Reporting Dashboard",
+      "detail": "A customer-facing dashboard for 1.5K users, with an AI skill that summarizes historical usage data to surface value."
+    },
+    {
+      "title": "MCP Server for ServiceNow",
+      "detail": "Connects ServiceNow with Claude for AI-driven interactions and workflow automation."
+    },
+    {
+      "title": "UI Builder Conversion Skill",
+      "detail": "A Claude skill that converts UI Builder experiences to a new UI framework for internal users."
+    },
+    {
+      "title": "Test Automation Skill",
+      "detail": "A Claude skill that generates UI Builder page tests and E2E flows at scale, saving 80% of manual time and cutting backlog volume by 53%."
+    }
+  ],
+  "tech": [
+    "JavaScript",
+    "Node.js",
+    "ServiceNow Platform",
+    "UI Builder",
+    "Kafka",
+    "REST APIs",
+    "Now Assist",
+    "Claude Skills",
+    "MCP",
+    "Selenium",
+    "Playwright"
+  ],
+  "certifications": [
+    "ServiceNow Certified System Administrator (CSA)",
+    "Lamma Award, Q2 2024 (ServiceNow)"
+  ]
+}

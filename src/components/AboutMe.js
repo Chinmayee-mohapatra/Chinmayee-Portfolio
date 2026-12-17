@@ -20,17 +20,17 @@ const AboutMe = () => {
           />
         </div>
         <div className="w-[50%] space-y-8">
-          <h2 className="text-3xl">React JS Developer</h2>
+          <h2 className="text-3xl">Software Engineer @ ServiceNow</h2>
           <p className="text-base text-justify w-[80%]">
-            I am Chinmayee Mohapatra a frontend web developer with a passion for
-            creating user-friendly and engaging experiences. I have experience
-            working with a variety of technologies and frameworks, and I am
-            always looking for new ways to improve my skills.
+            I am Chinmayee Mohapatra, a Software Engineer at ServiceNow since
+            July 2024. I own customer-facing and internal products, from
+            high-volume Kafka integrations to a consumption reporting dashboard
+            and Claude-powered tools that bring AI into everyday workflows.
           </p>
           <p className="text-base  text-justify w-[80%]">
-            I am proficient in JavaScript, ReactJS, Redux Toolkit, and Tailwind
-            CSS. I have used these technologies to build large-scale web
-            applications that are both functional and aesthetically pleasing.
+            I work with JavaScript, Node.js, the ServiceNow Platform, Kafka,
+            Claude Skills and MCP, and on the frontend with ReactJS, Redux
+            Toolkit, and Tailwind CSS.
           </p>
         </div>
       </div>

@@ -18,13 +18,13 @@ const SkillsAndServices = () => {
             <img src={SERVICE} alt="laptop" />
           </div>
           <h2 className="text-black font-semibold text-xl">
-            Frontend Development
+            Platform, Integrations & AI
           </h2>
           <p className="w-[70%] text-justify">
-            Specialized in creating high-quality, responsive websites and web
-            applications. I am committed to providing my clients with the best
-            possible service, and I am always happy to go the extra mile to
-            ensure that their projects are successful.
+            Building integrations, dashboards, and AI tooling on the
+            ServiceNow platform, along with high-quality, responsive web
+            applications in React. I am always happy to go the extra mile to
+            ensure that projects are successful.
           </p>
         </div>
 

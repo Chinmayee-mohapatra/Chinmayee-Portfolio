@@ -9,11 +9,12 @@ const IntroSection = () => {
         <p className="text-orange-200 text-xl md:text-3xl">Hi, It's me</p>
         <h1 className="text-4xl md:text-6xl">Chinmayee Mohapatra</h1>
         <h2 className="text-2xl md:text-4xl">
-          And I'm a <span className="text-orange-200">Frontend Developer</span>{" "}
+          And I'm a <span className="text-orange-200">Software Engineer</span>{" "}
         </h2>
         <p className="text-base md:text-lg w-full text-justify md:text-left md:w-[90%] ">
-          M.Tech graduate with experience working in JavaScript, ReactJS, Redux,
-          Tailwind CSS technologies for developing large scale applications.
+          Software Engineer at ServiceNow with 2+ years of experience building
+          customer-facing and internal products, Kafka integrations, and
+          Claude-powered AI tooling.
         </p>
 
         <div>
